@@ -172,16 +172,13 @@ class DetailPage extends StatelessWidget {
                         )
                         .toList(),
                   ),
-
                   const SizedBox(height: 25),
-
                   Text(
                     "Uploaded: $uploadDate",
                     style: const TextStyle(
                       color: Colors.grey,
                     ),
                   ),
-
                   const SizedBox(height: 30),
                 ],
               ),

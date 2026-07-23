@@ -188,45 +188,22 @@ class _CreateAccountPageState
 
 
               onPressed: (){
-
                 setState(() {
-
                   hideConfirm =
                   !hideConfirm;
-
                 });
-
               },
-
             ),
-
-
-
-
             const SizedBox(height:25),
-
-
-
             CustomButton(
-
               loading: loading,
-
               text:
               "Create Account",
-
               onPressed: signup,
-
             )
-
-
           ],
-
         ),
-
       ),
-
     );
-
   }
-
 }
